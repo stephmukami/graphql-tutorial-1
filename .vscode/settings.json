@@ -1,0 +1,13 @@
+{
+    "terminal.integrated.profiles.osx": {
+      "graphos": {
+        "path": "zsh",
+        "args": ["-l"],
+        "env": {
+          "APOLLO_KEY": "service:learngraph-wushilv:8Vk1OcKpCdD_t1fUv-5gxQ",
+          "APOLLO_GRAPH_REF": "learngraph-wushilv@current",
+        }
+      }
+    },
+    "terminal.integrated.defaultProfile.osx": "graphos"
+  }
